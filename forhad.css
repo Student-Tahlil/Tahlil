@@ -1,0 +1,128 @@
+h1{
+    background-color:#ee6969 ;
+    margin: 50px;
+    padding: 30px;
+    border-radius: 0px;
+    width: 90%;
+    text-align: center;
+}
+p{background-color: rgb(233, 236, 241);
+margin: 10px;
+padding: 20px;
+border-radius:0px;
+/* width: 40px; */
+text-align: left;}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+
+img{
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.statements {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 16px;
+}
+
+.statements h2 {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    color: #2e3a59;
+    margin-top: 24px;
+    text-align: center;
+}
+
+.statement {
+    font-family: 'Georgia', serif;
+    font-size: 1.1rem;
+    color: #2f3542;
+    line-height: 1.7;
+    margin: 12px auto;
+    max-width: 760px;
+}
+
+.contact-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.contact-details {
+    max-width: 420px;
+}
+
+.contact-details p {
+    margin: 10px 0;
+    padding: 14px 18px;
+    background-color: rgb(233, 236, 241);
+    border-radius: 10px;
+    text-align: left;
+}
+
+.contact-photo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 0 10px gray;
+    flex-shrink: 0;
+}
+
+.navbar{
+    background-color: #1e3a8a;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0px 2px 8px gray;
+}
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px 12px;
+}
+
+.navbar a:hover{
+    background-color: white;
+    color: #1e3a8a;
+    border-radius: 5px;
+}
+
+  
